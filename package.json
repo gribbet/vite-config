@@ -1,6 +1,6 @@
 {
   "name": "@gribbet/vite-config",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Shared Vite+ configuration.",
   "license": "MIT",
   "files": [
